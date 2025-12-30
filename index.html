@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FilmoraX – Top IMDb Movies</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --card: #111318;
+      --accent: #e50914;
+      --text: #ffffff;
+      --muted: #9ca3af;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #1a1d29, var(--bg));
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 60px;
+      position: sticky;
+      top: 0;
+      background: rgba(11,12,16,0.7);
+      backdrop-filter: blur(10px);
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--accent);
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    nav a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero {
+      padding: 80px 60px 60px;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1.1;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 500px;
+      margin-bottom: 30px;
+    }
+
+    .cta {
+      display: inline-block;
+      background: var(--accent);
+      padding: 14px 32px;
+      border-radius: 8px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 10px 30px rgba(229,9,20,0.3);
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #1b1f2a, #0f1117);
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .hero-card img {
+      width: 100%;
+      border-radius: 12px;
+    }
+
+    /* Section */
+    section {
+      padding: 60px;
+    }
+
+    .section-title {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 30px;
+    }
+
+    /* Movie Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    .movie {
+      background: var(--card);
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+
+    .movie:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+    }
+
+    .movie img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+    }
+
+    .movie-info {
+      padding: 16px;
+    }
+
+    .movie-info h3 {
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .rating {
+      color: #facc15;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    /* Footer */
+    footer {
+      padding: 40px 60px;
+      border-top: 1px solid #1f2937;
+      color: var(--muted);
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+
+      header { padding: 20px 30px; }
+      section { padding: 40px 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">FilmoraX</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Top IMDb</a>
+      <a href="#">Pricing</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div>
+      <h1>Discover the<br>Top IMDb Movies</h1>
+      <p>A SaaS-style movie discovery platform inspired by Netflix — curated, ranked, and beautifully presented.</p>
+      <a class="cta" href="#movies">Explore Now</a>
+    </div>
+    <div class="hero-card">
+      <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4" alt="Featured Movie">
+    </div>
+  </div>
+
+  <section id="movies">
+    <div class="section-title">🔥 Top Rated on IMDb</div>
+    <div class="grid">
+
+<!-- 1 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/81G+X3R5lCL._AC_SY679_.jpg" /><div class="movie-info"><h3>The Shawshank Redemption</h3><div class="rating">⭐ 9.3</div></div></div>
+
+<!-- 2 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51EG732BV3L.jpg" /><div class="movie-info"><h3>The Godfather</h3><div class="rating">⭐ 9.2</div></div></div>
+
+<!-- 3 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/71c05lTE03L._AC_SY679_.jpg" /><div class="movie-info"><h3>The Dark Knight</h3><div class="rating">⭐ 9.0</div></div></div>
+
+<!-- 4 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51NiGlapXlL.jpg" /><div class="movie-info"><h3>12 Angry Men</h3><div class="rating">⭐ 9.0</div></div></div>
+
+<!-- 5 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/71c8N1nqQ9L._AC_SY679_.jpg" /><div class="movie-info"><h3>Schindler's List</h3><div class="rating">⭐ 9.0</div></div></div>
+
+<!-- 6 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51rOnIjLqzL.jpg" /><div class="movie-info"><h3>The Lord of the Rings: Return of the King</h3><div class="rating">⭐ 9.0</div></div></div>
+
+<!-- 7 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51v5ZpFyaFL.jpg" /><div class="movie-info"><h3>Pulp Fiction</h3><div class="rating">⭐ 8.9</div></div></div>
+
+<!-- 8 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51Qvs9i5a%2BL._AC_.jpg" /><div class="movie-info"><h3>The Good, the Bad and the Ugly</h3><div class="rating">⭐ 8.8</div></div></div>
+
+<!-- 9 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/71xBLRBYOiL._AC_SY679_.jpg" /><div class="movie-info"><h3>Fight Club</h3><div class="rating">⭐ 8.8</div></div></div>
+
+<!-- 10 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51k0qa6m+RL.jpg" /><div class="movie-info"><h3>Forrest Gump</h3><div class="rating">⭐ 8.8</div></div></div>
+
+<!-- 11 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/81p+xe8cbnL._AC_SY679_.jpg" /><div class="movie-info"><h3>Inception</h3><div class="rating">⭐ 8.8</div></div></div>
+
+<!-- 12 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/71dQZrU1KGL._AC_SY679_.jpg" /><div class="movie-info"><h3>The Lord of the Rings: The Two Towers</h3><div class="rating">⭐ 8.8</div></div></div>
+
+<!-- 13 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51EG732BV3L.jpg" /><div class="movie-info"><h3>The Matrix</h3><div class="rating">⭐ 8.7</div></div></div>
+
+<!-- 14 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51rOnIjLqzL.jpg" /><div class="movie-info"><h3>Goodfellas</h3><div class="rating">⭐ 8.7</div></div></div>
+
+<!-- 15 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51yGJ6H+M-L.jpg" /><div class="movie-info"><h3>Star Wars: Episode V – The Empire Strikes Back</h3><div class="rating">⭐ 8.7</div></div></div>
+
+<!-- 16 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51qMH8u2VyL.jpg" /><div class="movie-info"><h3>Interstellar</h3><div class="rating">⭐ 8.7</div></div></div>
+
+<!-- 17 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51n6r9FZ3JL.jpg" /><div class="movie-info"><h3>Seven Samurai</h3><div class="rating">⭐ 8.6</div></div></div>
+
+<!-- 18 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51y0yZ7kzCL.jpg" /><div class="movie-info"><h3>City of God</h3><div class="rating">⭐ 8.6</div></div></div>
+
+<!-- 19 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/71xBLRBYOiL._AC_SY679_.jpg" /><div class="movie-info"><h3>Se7en</h3><div class="rating">⭐ 8.6</div></div></div>
+
+<!-- 20 -->
+<div class="movie"><img src="https://m.media-amazon.com/images/I/51oBxmV-dML.jpg" /><div class="movie-info"><h3>Spirited Away</h3><div class="rating">⭐ 8.6</div></div></div>
+
+</div>
+</section>
+
+  <footer>
+    © 2025 FilmoraX • Netflix‑inspired SaaS UI • Built for learning & demo
+  </footer>
+
+</body>
+</html>
